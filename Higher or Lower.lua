@@ -2,7 +2,8 @@
 		File: Higher or Lower.lua
 		Created By: Henry King
 		Date Created: 5/19/2026
-		Version: 1.0
+		Updated: 5/25/2026
+		Version: 1.1
 ]]--
 print("Welcome to Higher or Lower!")
 
@@ -22,15 +23,13 @@ while lives > 0 do
 	
 	lives = lives - 1
 	
-	if lives <= 0 then
-		print("You died. Oops. :(")
-		break
-	end
-	
 	local guess = tonumber(io.read())
 
 	if guess == randomNumber then
 		print("Correct! You win! Yay! :D")
+		break
+	elseif lives <= 0 then
+		print("You died. Oops. :(")
 		break
 	elseif guess < randomNumber then
 		print("Higher!")
